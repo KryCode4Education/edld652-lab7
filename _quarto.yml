@@ -1,6 +1,6 @@
 project:
   type: website
-  output-dir: posts
+  output-dir: docs
 
 website:
   description: "For EDLD 652"
