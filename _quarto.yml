@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: posts
+
+website:
+  description: "For EDLD 652"
+  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  title: "James & Ramtin's Final Project"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/KryCode4Education
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: true
+
+editor: visual
+execute:
+  warning: false
+  message: false

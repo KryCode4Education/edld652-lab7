@@ -1,0 +1,16 @@
+---
+title: "Post the First"
+description: "Sampling the Quarto blog feature."
+author: "James Phillips"
+date: "2026-02-18"
+categories: [data visualization, R]
+draft: false
+---
+
+This post will primarily discuss our progress on the completion of our final project.
+
+```{r}
+#| echo: true
+
+```
+
