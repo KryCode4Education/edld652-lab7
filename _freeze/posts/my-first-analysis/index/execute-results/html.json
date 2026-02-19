@@ -1,0 +1,15 @@
+{
+  "hash": "407b160855cbec5da3e3ce4df671b51f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Post the First\"\ndescription: \"Sampling the Quarto blog feature.\"\nauthor: \"James Phillips\"\ndate: \"2026-02-18\"\ncategories: [data visualization, R]\ndraft: false\n---\n\nThis post will primarily discuss our progress on the completion of our final project.\n\n\n::: {.cell}\n\n:::\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
